@@ -10,12 +10,15 @@ interno de Fixacar (fixacar-subastas.vercel.app) para que los vendedores prepare
 
 ## Qué datos lee
 - Solo las subastas, piezas y pedidos que el portal le muestra a Fixacar como proveedor.
+- Un código al azar que la extensión crea al instalarse y que se queda en ese navegador. Va con cada lectura y
+  Fixacar le pone el nombre del vendedor, para saber en su sitio interno quién hizo la última lectura. No sirve
+  para entrar a nada y no se usa para nada más.
 - Solo en esos dos portales. No lee ninguna otra página ni el historial de navegación.
 
 ## Qué NO hace
 - No lee, guarda ni envía usuarios, claves ni códigos de verificación.
 - No envía ofertas ni cambia nada en los portales: solo consulta.
-- No recoge datos personales del vendedor, no usa publicidad ni analítica, y no vende ni comparte datos con terceros.
+- No lee el correo ni la cuenta del navegador del vendedor, no usa publicidad ni analítica, y no vende ni comparte datos con terceros.
 
 ## Dónde quedan los datos
 Se envían por conexión cifrada (HTTPS) al sitio interno de Fixacar y se guardan en su base de datos, a la que
